@@ -1,6 +1,9 @@
 ## entity
+
 `ts` `tm_struct` `time_fmt_str`
+
 ## dimension
+
 `now` `zoned`
 ```mermaid
 flowchart TD
